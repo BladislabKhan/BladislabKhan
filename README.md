@@ -4,9 +4,13 @@
 
 📍 Russia · Working remotely
 
-**Telegram:** [@bladislab_k](https://t.me/bladislab_k) · **Email:** Coming soon
+---
 
-**LinkedIn:** Coming soon · **Portfolio:** Coming soon
+### 📬 Connect
+
+**Telegram:** [@bladislab_k](https://t.me/bladislab_k) · **Email:** Coming soon · **LinkedIn:** Coming soon · **Portfolio:** Coming soon
+
+---
 
 If you like my pet projects, feel free to support them with a star ⭐
 
